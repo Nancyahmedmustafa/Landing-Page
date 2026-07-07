@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - SaaSCo</title>
+    <!-- Bootstrap 5 CSS (LTR) -->
+    <link id="bs-ltr" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS (RTL) -->
+    <link id="bs-rtl" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
+        rel="stylesheet" disabled>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease-in-out
+        }
+
+        body.loaded {
+            opacity: 1;
+            visibility: visible
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="https://unpkg.com/i18next@23.2.3/dist/umd/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-http-backend@2.2.1/i18nextHttpBackend.min.js"></script>
+    <script
+        src="https://unpkg.com/i18next-browser-languagedetector@7.1.0/i18nextBrowserLanguageDetector.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">SaaSCo.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="global.nav.home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="global.nav.about">About</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html"
+                            data-i18n="global.nav.services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html"
+                            data-i18n="global.nav.pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html" data-i18n="global.nav.faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"
+                            data-i18n="global.nav.contact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a href="#" class="btn btn-outline-custom" id="lang-toggle"
+                        data-i18n="global.nav.lang_toggle">العربية</a>
+                    <a href="pricing.html" class="btn btn-custom" data-i18n="global.buttons.get_started">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-primary text-white text-center py-5">
+        <div class="container reveal">
+            <h1 class="display-4 fw-bold mb-3" data-i18n="services.header.title">Our Services</h1>
+            <p class="lead opacity-75 mx-auto" style="max-width: 600px;" data-i18n="services.header.subtitle">
+                Comprehensive solutions for your digital transformation journey.</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100 feature-card">
+                        <div class="card-body p-4">
+                            <div class="icon-box mb-3"><i class="bi bi-code-square"></i></div>
+                            <h4 class="mb-3" data-i18n="services.cards.custom_dev_title">Custom Development</h4>
+                            <p class="text-muted mb-4" data-i18n="services.cards.custom_dev_desc">Tailor-made software
+                                solutions designed to fit your specific business requirements and workflows perfectly.
+                            </p>
+                            <a href="#" class="text-primary text-decoration-none fw-bold"
+                                data-i18n="global.buttons.learn_more">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100 feature-card">
+                        <div class="card-body p-4">
+                            <div class="icon-box mb-3"><i class="bi bi-cloud-arrow-up"></i></div>
+                            <h4 class="mb-3" data-i18n="services.cards.cloud_title">Cloud Migration</h4>
+                            <p class="text-muted mb-4" data-i18n="services.cards.cloud_desc">Seamlessly move your
+                                infrastructure to the cloud with our expert migration strategies and minimal downtime.
+                            </p>
+                            <a href="#" class="text-primary text-decoration-none fw-bold"
+                                data-i18n="global.buttons.learn_more">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100 feature-card">
+                        <div class="card-body p-4">
+                            <div class="icon-box mb-3"><i class="bi bi-shield-check"></i></div>
+                            <h4 class="mb-3" data-i18n="services.cards.security_title">Cyber Security</h4>
+                            <p class="text-muted mb-4" data-i18n="services.cards.security_desc">Protect your valuable
+                                data with our state-of-the-art security audits, monitoring, and compliance services.</p>
+                            <a href="#" class="text-primary text-decoration-none fw-bold"
+                                data-i18n="global.buttons.learn_more">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100 feature-card">
+                        <div class="card-body p-4">
+                            <div class="icon-box mb-3"><i class="bi bi-graph-up"></i></div>
+                            <h4 class="mb-3" data-i18n="services.cards.analytics_title">Data Analytics</h4>
+                            <p class="text-muted mb-4" data-i18n="services.cards.analytics_desc">Turn your data into
+                                actionable insights with our advanced analytics and visualization tools.</p>
+                            <a href="#" class="text-primary text-decoration-none fw-bold"
+                                data-i18n="global.buttons.learn_more">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100 feature-card">
+                        <div class="card-body p-4">
+                            <div class="icon-box mb-3"><i class="bi bi-phone"></i></div>
+                            <h4 class="mb-3" data-i18n="services.cards.mobile_title">Mobile Solutions</h4>
+                            <p class="text-muted mb-4" data-i18n="services.cards.mobile_desc">Reach your customers on
+                                the go with responsive, high-performance mobile applications.</p>
+                            <a href="#" class="text-primary text-decoration-none fw-bold"
+                                data-i18n="global.buttons.learn_more">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100 feature-card">
+                        <div class="card-body p-4">
+                            <div class="icon-box mb-3"><i class="bi bi-lightbulb"></i></div>
+                            <h4 class="mb-3" data-i18n="services.cards.consulting_title">IT Consulting</h4>
+                            <p class="text-muted mb-4" data-i18n="services.cards.consulting_desc">Strategic advice to
+                                help you align your technology with your business goals.</p>
+                            <a href="#" class="text-primary text-decoration-none fw-bold"
+                                data-i18n="global.buttons.learn_more">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="bg-light-custom py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 reveal" data-i18n="services.process.title">Our Process</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4 mb-md-0 reveal">
+                    <div class="bg-white p-4 rounded-circle shadow-sm d-inline-block mb-3"
+                        style="width: 100px; height: 100px; line-height: 50px;">
+                        <i class="bi bi-search fs-1 text-primary"></i>
+                    </div>
+                    <h5 data-i18n="services.process.step1_title">1. Discover</h5>
+                    <p class="text-muted" data-i18n="services.process.step1_desc">We analyze your needs and goals.</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0 reveal">
+                    <div class="bg-white p-4 rounded-circle shadow-sm d-inline-block mb-3"
+                        style="width: 100px; height: 100px; line-height: 50px;">
+                        <i class="bi bi-pencil-square fs-1 text-primary"></i>
+                    </div>
+                    <h5 data-i18n="services.process.step2_title">2. Design</h5>
+                    <p class="text-muted" data-i18n="services.process.step2_desc">We create the blueprint for success.
+                    </p>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="bg-white p-4 rounded-circle shadow-sm d-inline-block mb-3"
+                        style="width: 100px; height: 100px; line-height: 50px;">
+                        <i class="bi bi-rocket-takeoff fs-1 text-primary"></i>
+                    </div>
+                    <h5 data-i18n="services.process.step3_title">3. Deploy</h5>
+                    <p class="text-muted" data-i18n="services.process.step3_desc">We launch and support your growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="text-white mb-3">SaaSCo.</h4>
+                    <p class="small text-muted" data-i18n="global.footer.tagline">Building the future of digital
+                        solutions...</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.links_title">Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none" data-i18n="global.nav.home">Home</a></li>
+                        <li><a href="about.html" class="text-decoration-none" data-i18n="global.nav.about">About</a>
+                        </li>
+                        <li><a href="services.html" class="text-decoration-none"
+                                data-i18n="global.nav.services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.support_title">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="faq.html" class="text-decoration-none" data-i18n="global.nav.faq">FAQ</a></li>
+                        <li><a href="contact.html" class="text-decoration-none"
+                                data-i18n="global.nav.contact">Contact</a></li>
+                        <li><a href="privacy.html" class="text-decoration-none"
+                                data-i18n="global.footer.privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4 text-center text-md-end">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.follow_title">Follow Us</h6>
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 fs-5">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0" data-i18n="global.footer.rights">© 2024 SaaSCo. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="privacy.html" class="small text-decoration-none ms-3"
+                        data-i18n="global.footer.privacy">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

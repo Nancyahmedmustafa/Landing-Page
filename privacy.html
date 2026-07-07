@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - SaaSCo</title>
+    <!-- Bootstrap 5 CSS (LTR) -->
+    <link id="bs-ltr" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS (RTL) -->
+    <link id="bs-rtl" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
+        rel="stylesheet" disabled>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease-in-out
+        }
+
+        body.loaded {
+            opacity: 1;
+            visibility: visible
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="https://unpkg.com/i18next@23.2.3/dist/umd/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-http-backend@2.2.1/i18nextHttpBackend.min.js"></script>
+    <script
+        src="https://unpkg.com/i18next-browser-languagedetector@7.1.0/i18nextBrowserLanguageDetector.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">SaaSCo.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="global.nav.home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="global.nav.about">About</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="services.html"
+                            data-i18n="global.nav.services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html"
+                            data-i18n="global.nav.pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html" data-i18n="global.nav.faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"
+                            data-i18n="global.nav.contact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a href="#" class="btn btn-outline-custom" id="lang-toggle"
+                        data-i18n="global.nav.lang_toggle">العربية</a>
+                    <a href="pricing.html" class="btn btn-custom" data-i18n="global.buttons.get_started">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-light-custom text-center py-5">
+        <div class="container reveal">
+            <h1 class="display-4 fw-bold mb-3" data-i18n="privacy.header.title">Privacy Policy</h1>
+            <p class="lead text-muted" data-i18n="privacy.header.subtitle">Last Updated: October 2023</p>
+        </div>
+    </section>
+
+    <!-- Policy Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="bg-white p-5 rounded-3 shadow-sm border">
+                        <h4 data-i18n="privacy.intro_title">1. Introduction</h4>
+                        <p class="text-muted" data-i18n="privacy.intro_text">Welcome to SaaSCo...</p>
+
+                        <hr class="my-4">
+
+                        <h4 data-i18n="privacy.collect_title">2. Information We Collect</h4>
+                        <p class="text-muted" data-i18n="privacy.collect_text">We may collect...</p>
+                        <ul class="text-muted">
+                            <li data-i18n-html="privacy.collect_li1"><strong>Identity Data:</strong> includes first
+                                name...</li>
+                            <li data-i18n-html="privacy.collect_li2"><strong>Contact Data:</strong> includes billing
+                                address...</li>
+                            <li data-i18n-html="privacy.collect_li3"><strong>Technical Data:</strong> includes internet
+                                protocol...</li>
+                        </ul>
+
+                        <hr class="my-4">
+
+                        <h4 data-i18n="privacy.use_title">3. How We Use Your Data</h4>
+                        <p class="text-muted" data-i18n="privacy.use_text">We will only use...</p>
+                        <ul class="text-muted">
+                            <li data-i18n="privacy.use_li1">Where we need to perform...</li>
+                            <li data-i18n="privacy.use_li2">Where it is necessary for our legitimate interests...</li>
+                        </ul>
+
+                        <hr class="my-4">
+
+                        <h4 data-i18n="privacy.security_title">4. Data Security</h4>
+                        <p class="text-muted" data-i18n="privacy.security_text">We have put in place appropriate
+                            security...</p>
+
+                        <hr class="my-4">
+
+                        <h4 data-i18n="privacy.contact_title">5. Contact Us</h4>
+                        <p class="text-muted mb-0" data-i18n-html="privacy.contact_text">If you have any questions...
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="text-white mb-3">SaaSCo.</h4>
+                    <p class="small text-muted" data-i18n="global.footer.tagline">Building the future of digital
+                        solutions...</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.links_title">Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none" data-i18n="global.nav.home">Home</a></li>
+                        <li><a href="about.html" class="text-decoration-none" data-i18n="global.nav.about">About</a>
+                        </li>
+                        <li><a href="services.html" class="text-decoration-none"
+                                data-i18n="global.nav.services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.support_title">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="faq.html" class="text-decoration-none" data-i18n="global.nav.faq">FAQ</a></li>
+                        <li><a href="contact.html" class="text-decoration-none"
+                                data-i18n="global.nav.contact">Contact</a></li>
+                        <li><a href="privacy.html" class="text-decoration-none"
+                                data-i18n="global.footer.privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4 text-center text-md-end">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.follow_title">Follow Us</h6>
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 fs-5">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0" data-i18n="global.footer.rights">© 2024 SaaSCo. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="privacy.html" class="small text-decoration-none ms-3"
+                        data-i18n="global.footer.privacy">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

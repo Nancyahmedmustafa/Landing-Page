@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional SaaS Landing Page">
+    <title>SaaSCo - Grow Your Business</title>
+    <!-- Bootstrap 5 CSS (LTR) -->
+    <link id="bs-ltr" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS (RTL) -->
+    <link id="bs-rtl" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
+        rel="stylesheet" disabled>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <!-- Anti-Flash Styles -->
+    <style>
+        body {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        body.loaded {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- i18next Libraries -->
+    <script src="https://unpkg.com/i18next@23.2.3/dist/umd/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-http-backend@2.2.1/i18nextHttpBackend.min.js"></script>
+    <script
+        src="https://unpkg.com/i18next-browser-languagedetector@7.1.0/i18nextBrowserLanguageDetector.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">SaaSCo.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html"
+                            data-i18n="global.nav.home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="global.nav.about">About</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="services.html"
+                            data-i18n="global.nav.services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html"
+                            data-i18n="global.nav.pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html" data-i18n="global.nav.faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"
+                            data-i18n="global.nav.contact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a href="#" class="btn btn-outline-custom" id="lang-toggle"
+                        data-i18n="global.nav.lang_toggle">العربية</a>
+                    <a href="pricing.html" class="btn btn-custom" data-i18n="global.buttons.get_started">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content reveal">
+                    <h1 data-i18n="home.hero.title">Scale Your Business with Confidence</h1>
+                    <p data-i18n="home.hero.subtitle">The ultimate platform for modern SaaS growth. Fast, secure, and
+                        reliable.</p>
+                    <div class="d-flex gap-3">
+                        <a href="pricing.html" class="btn btn-custom btn-lg" data-i18n="global.buttons.get_started">Get
+                            Started</a>
+                        <a href="about.html" class="btn btn-outline-custom btn-lg"
+                            data-i18n="global.buttons.learn_more">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0 reveal">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2600&auto=format&fit=crop"
+                        alt="SaaS Dashboard Analytics" class="img-fluid rounded-4 shadow-lg hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="py-4 bg-light border-bottom border-top">
+        <div class="container text-center">
+            <p class="text-muted mb-3 small fw-bold text-uppercase" data-i18n="home.trust.label">Trusted by market
+                leaders</p>
+            <div class="d-flex justify-content-center gap-5 flex-wrap opacity-50 grayscale-logos">
+                <h4 class="m-0 fw-bold text-secondary">ACME</h4>
+                <h4 class="m-0 fw-bold text-secondary">Global.inc</h4>
+                <h4 class="m-0 fw-bold text-secondary">Starlight</h4>
+                <h4 class="m-0 fw-bold text-secondary">Umbrella</h4>
+                <h4 class="m-0 fw-bold text-secondary">Hexagon</h4>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="mb-3" data-i18n="home.features.title">Why Choose Us?</h2>
+                <div class="mx-auto" style="width: 50px; height: 3px; background: var(--primary-color);"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="feature-card">
+                        <div class="icon-box"><i class="bi bi-lightning-charge-fill"></i></div>
+                        <h4 data-i18n="home.features.card1_title">Lightning Fast</h4>
+                        <p class="text-muted" data-i18n="home.features.card1_desc">Optimized for speed and performance
+                            to keep your users engaged.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="feature-card">
+                        <div class="icon-box"><i class="bi bi-shield-lock-fill"></i></div>
+                        <h4 data-i18n="home.features.card2_title">Secure by Design</h4>
+                        <p class="text-muted" data-i18n="home.features.card2_desc">Enterprise-grade security protecting
+                            your data 24/7.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="feature-card">
+                        <div class="icon-box"><i class="bi bi-headset"></i></div>
+                        <h4 data-i18n="home.features.card3_title">24/7 Support</h4>
+                        <p class="text-muted" data-i18n="home.features.card3_desc">Our dedicated team is here to help
+                            you anytime, anywhere.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="bg-light-custom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 reveal">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=2600&auto=format&fit=crop"
+                        alt="How It Works" class="img-fluid rounded-3 shadow-sm border">
+                </div>
+                <div class="col-lg-5 offset-lg-1 reveal">
+                    <h2 class="mb-4" data-i18n="home.how_it_works.title">How It Works</h2>
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold"
+                                style="width: 40px; height: 40px;">1</div>
+                        </div>
+                        <div class="ms-3 flex-grow-1">
+                            <h5 data-i18n="home.how_it_works.step1_title">Create an Account</h5>
+                            <p class="text-muted" data-i18n="home.how_it_works.step1_desc">Sign up in seconds and get
+                                instant access to your dashboard.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold"
+                                style="width: 40px; height: 40px;">2</div>
+                        </div>
+                        <div class="ms-3 flex-grow-1">
+                            <h5 data-i18n="home.how_it_works.step2_title">Configure Settings</h5>
+                            <p class="text-muted" data-i18n="home.how_it_works.step2_desc">Customize the platform to
+                                match your brand and workflow needs.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold"
+                                style="width: 40px; height: 40px;">3</div>
+                        </div>
+                        <div class="ms-3 flex-grow-1">
+                            <h5 data-i18n="home.how_it_works.step3_title">Launch & Grow</h5>
+                            <p class="text-muted" data-i18n="home.how_it_works.step3_desc">Publish your project and
+                                watch your business scale effortlessly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 reveal" data-i18n="home.testimonials.title">What Clients Say</h2>
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="mb-3 text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="text-muted mb-4" data-i18n="home.testimonials.review1">"This platform transformed
+                                how we handle our daily operations. Highly recommended!"</p>
+                            <div class="d-flex align-items-center">
+                                <div class="bg-secondary rounded-circle" style="width: 40px; height: 40px;"></div>
+                                <div class="ms-3">
+                                    <h6 class="mb-0">Sarah Johnson</h6>
+                                    <small class="text-muted" data-i18n="home.testimonials.author1_role">CEO,
+                                        TechStart</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="mb-3 text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="text-muted mb-4" data-i18n="home.testimonials.review2">"The multilingual support
+                                is fantastic. It helped us reach markets we never thought possible."</p>
+                            <div class="d-flex align-items-center">
+                                <div class="bg-secondary rounded-circle" style="width: 40px; height: 40px;"></div>
+                                <div class="ms-3">
+                                    <h6 class="mb-0">Ahmed Ali</h6>
+                                    <small class="text-muted" data-i18n="home.testimonials.author2_role">Founder,
+                                        LogiCorp</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="mb-3 text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-half"></i>
+                            </div>
+                            <p class="text-muted mb-4" data-i18n="home.testimonials.review3">"Clean design, fast
+                                performance, and excellent support. A solid choice for any SaaS."</p>
+                            <div class="d-flex align-items-center">
+                                <div class="bg-secondary rounded-circle" style="width: 40px; height: 40px;"></div>
+                                <div class="ms-3">
+                                    <h6 class="mb-0">Mike Chen</h6>
+                                    <small class="text-muted" data-i18n="home.testimonials.author3_role">CTO,
+                                        DevFlow</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-primary text-white text-center py-5">
+        <div class="container reveal">
+            <h2 class="mb-3" data-i18n="home.cta.title">Ready to Get Started?</h2>
+            <p class="lead mb-4 opacity-75" data-i18n="home.cta.subtitle">Join thousands of satisfied users today.</p>
+            <a href="pricing.html" class="btn btn-light btn-lg rounded-pill px-5 text-primary fw-bold"
+                data-i18n="global.buttons.view_pricing">View Pricing</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="text-white mb-3">SaaSCo.</h4>
+                    <p class="small text-muted" data-i18n="global.footer.tagline">Building the future of digital
+                        solutions with precision and passion.</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.links_title">Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none" data-i18n="global.nav.home">Home</a></li>
+                        <li><a href="about.html" class="text-decoration-none" data-i18n="global.nav.about">About</a>
+                        </li>
+                        <li><a href="services.html" class="text-decoration-none"
+                                data-i18n="global.nav.services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.support_title">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="faq.html" class="text-decoration-none" data-i18n="global.nav.faq">FAQ</a></li>
+                        <li><a href="contact.html" class="text-decoration-none"
+                                data-i18n="global.nav.contact">Contact</a></li>
+                        <li><a href="privacy.html" class="text-decoration-none"
+                                data-i18n="global.footer.privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4 text-center text-md-end">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.follow_title">Follow Us</h6>
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 fs-5">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0" data-i18n="global.footer.rights">© 2024 SaaSCo. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="privacy.html" class="small text-decoration-none ms-3"
+                        data-i18n="global.footer.privacy">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

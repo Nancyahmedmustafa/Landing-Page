@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SaaSCo</title>
+    <!-- Bootstrap 5 CSS (LTR) -->
+    <link id="bs-ltr" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS (RTL) -->
+    <link id="bs-rtl" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
+        rel="stylesheet" disabled>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease-in-out
+        }
+
+        body.loaded {
+            opacity: 1;
+            visibility: visible
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="https://unpkg.com/i18next@23.2.3/dist/umd/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-http-backend@2.2.1/i18nextHttpBackend.min.js"></script>
+    <script
+        src="https://unpkg.com/i18next-browser-languagedetector@7.1.0/i18nextBrowserLanguageDetector.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">SaaSCo.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="global.nav.home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html"
+                            data-i18n="global.nav.about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html"
+                            data-i18n="global.nav.services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html"
+                            data-i18n="global.nav.pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html" data-i18n="global.nav.faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"
+                            data-i18n="global.nav.contact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2">
+                    <a href="#" class="btn btn-outline-custom" id="lang-toggle"
+                        data-i18n="global.nav.lang_toggle">العربية</a>
+                    <a href="pricing.html" class="btn btn-custom" data-i18n="global.buttons.get_started">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-light-custom text-center py-5">
+        <div class="container reveal">
+            <h1 class="display-4 fw-bold mb-3" data-i18n="about.header.title">Our Mission</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 600px;" data-i18n="about.header.subtitle">We are
+                dedicated to building the future of software with innovation and integrity.</p>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 reveal">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2600&auto=format&fit=crop"
+                        alt="Our Team" class="img-fluid rounded-3 shadow-sm">
+                </div>
+                <div class="col-lg-6 reveal">
+                    <h2 class="mb-4" data-i18n="about.story.title">Our Story</h2>
+                    <p class="text-muted" data-i18n="about.story.p1">Founded in 2020, SaaSCo began with a simple idea...
+                    </p>
+                    <p class="text-muted" data-i18n="about.story.p2">We believe in transparency...</p>
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <h2 class="fw-bold text-primary">10k+</h2>
+                            <small class="text-muted text-uppercase" data-i18n="about.story.stat1_label">Active
+                                Users</small>
+                        </div>
+                        <div class="col-6">
+                            <h2 class="fw-bold text-primary">99.9%</h2>
+                            <small class="text-muted text-uppercase" data-i18n="about.story.stat2_label">Uptime
+                                Guarantee</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-5 bg-light-custom">
+        <div class="container">
+            <h2 class="text-center mb-5 reveal" data-i18n="about.team.title">Meet the Team</h2>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6 reveal">
+                    <div class="card border-0 shadow-sm text-center p-3">
+                        <div class="mb-3 mx-auto rounded-circle bg-secondary overflow-hidden"
+                            style="width: 100px; height: 100px;">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=2574&auto=format&fit=crop"
+                                class="w-100 h-100 object-fit-cover" alt="CEO">
+                        </div>
+                        <h5 class="mb-1">James Smith</h5>
+                        <small class="text-muted" data-i18n="about.team.role1">CEO & Founder</small>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal">
+                    <div class="card border-0 shadow-sm text-center p-3">
+                        <div class="mb-3 mx-auto rounded-circle bg-secondary overflow-hidden"
+                            style="width: 100px; height: 100px;">
+                            <img src="https://images.unsplash.com/photo-1573496359-136d4745edaf?q=80&w=2576&auto=format&fit=crop"
+                                class="w-100 h-100 object-fit-cover" alt="CTO">
+                        </div>
+                        <h5 class="mb-1">Sarah Conner</h5>
+                        <small class="text-muted" data-i18n="about.team.role2">CTO</small>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal">
+                    <div class="card border-0 shadow-sm text-center p-3">
+                        <div class="mb-3 mx-auto rounded-circle bg-secondary overflow-hidden"
+                            style="width: 100px; height: 100px;">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=2522&auto=format&fit=crop"
+                                class="w-100 h-100 object-fit-cover" alt="Head of Product">
+                        </div>
+                        <h5 class="mb-1">Emily Davis</h5>
+                        <small class="text-muted" data-i18n="about.team.role3">Head of Product</small>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 reveal">
+                    <div class="card border-0 shadow-sm text-center p-3">
+                        <div class="mb-3 mx-auto rounded-circle bg-secondary overflow-hidden"
+                            style="width: 100px; height: 100px;">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=2574&auto=format&fit=crop"
+                                class="w-100 h-100 object-fit-cover" alt="Lead Developer">
+                        </div>
+                        <h5 class="mb-1">Michael Brown</h5>
+                        <small class="text-muted" data-i18n="about.team.role4">Lead Developer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="text-white mb-3">SaaSCo.</h4>
+                    <p class="small text-muted" data-i18n="global.footer.tagline">Building the future of digital
+                        solutions...</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.links_title">Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none" data-i18n="global.nav.home">Home</a></li>
+                        <li><a href="about.html" class="text-decoration-none" data-i18n="global.nav.about">About</a>
+                        </li>
+                        <li><a href="services.html" class="text-decoration-none"
+                                data-i18n="global.nav.services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.support_title">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="faq.html" class="text-decoration-none" data-i18n="global.nav.faq">FAQ</a></li>
+                        <li><a href="contact.html" class="text-decoration-none"
+                                data-i18n="global.nav.contact">Contact</a></li>
+                        <li><a href="privacy.html" class="text-decoration-none"
+                                data-i18n="global.footer.privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4 text-center text-md-end">
+                    <h6 class="text-uppercase fw-bold mb-3" data-i18n="global.footer.follow_title">Follow Us</h6>
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 fs-5">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small mb-0" data-i18n="global.footer.rights">© 2024 SaaSCo. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="privacy.html" class="small text-decoration-none ms-3"
+                        data-i18n="global.footer.privacy">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

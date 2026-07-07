@@ -1,0 +1,216 @@
+{
+    "global": {
+        "nav": {
+            "home": "Home",
+            "about": "About",
+            "services": "Services",
+            "pricing": "Pricing",
+            "faq": "FAQ",
+            "contact": "Contact",
+            "lang_toggle": "العربية"
+        },
+        "footer": {
+            "tagline": "Building the future of digital solutions with precision and passion.",
+            "links_title": "Links",
+            "support_title": "Support",
+            "follow_title": "Follow Us",
+            "rights": "© 2024 SaaSCo. All rights reserved.",
+            "privacy": "Privacy Policy"
+        },
+        "buttons": {
+            "get_started": "Get Started",
+            "learn_more": "Learn More",
+            "view_pricing": "View Pricing",
+            "send_message": "Send Message"
+        }
+    },
+    "home": {
+        "hero": {
+            "title": "Scale Your Business with Confidence",
+            "subtitle": "The ultimate platform for modern SaaS growth. Fast, secure, and reliable."
+        },
+        "trust": {
+            "label": "Trusted by market leaders"
+        },
+        "features": {
+            "title": "Why Choose Us?",
+            "card1_title": "Lightning Fast",
+            "card1_desc": "Optimized for speed and performance to keep your users engaged.",
+            "card2_title": "Secure by Design",
+            "card2_desc": "Enterprise-grade security protecting your data 24/7.",
+            "card3_title": "24/7 Support",
+            "card3_desc": "Our dedicated team is here to help you anytime, anywhere."
+        },
+        "how_it_works": {
+            "title": "How It Works",
+            "step1_title": "Create an Account",
+            "step1_desc": "Sign up in seconds and get instant access to your dashboard.",
+            "step2_title": "Configure Settings",
+            "step2_desc": "Customize the platform to match your brand and workflow needs.",
+            "step3_title": "Launch & Grow",
+            "step3_desc": "Publish your project and watch your business scale effortlessly."
+        },
+        "testimonials": {
+            "title": "What Clients Say",
+            "review1": "This platform transformed how we handle our daily operations. Highly recommended!",
+            "author1_role": "CEO, TechStart",
+            "review2": "The multilingual support is fantastic. It helped us reach markets we never thought possible.",
+            "author2_role": "Founder, LogiCorp",
+            "review3": "Clean design, fast performance, and excellent support. A solid choice for any SaaS.",
+            "author3_role": "CTO, DevFlow"
+        },
+        "cta": {
+            "title": "Ready to Get Started?",
+            "subtitle": "Join thousands of satisfied users today."
+        }
+    },
+    "about": {
+        "header": {
+            "title": "Our Mission",
+            "subtitle": "We are dedicated to building the future of software with innovation and integrity."
+        },
+        "story": {
+            "title": "Our Story",
+            "p1": "Founded in 2020, SaaSCo began with a simple idea: make enterprise-grade software accessible to everyone. What started as a small team of 3 engineers has grown into a global company serving thousands of customers.",
+            "p2": "We believe in transparency, speed, and user-centric design. Every feature we build is aimed at solving real-world problems for our users.",
+            "stat1_label": "Active Users",
+            "stat2_label": "Uptime Guarantee"
+        },
+        "team": {
+            "title": "Meet the Team",
+            "role1": "CEO & Founder",
+            "role2": "CTO",
+            "role3": "Head of Product",
+            "role4": "Lead Developer"
+        }
+    },
+    "services": {
+        "header": {
+            "title": "Our Services",
+            "subtitle": "Comprehensive solutions for your digital transformation journey."
+        },
+        "cards": {
+            "custom_dev_title": "Custom Development",
+            "custom_dev_desc": "Tailor-made software solutions designed to fit your specific business requirements and workflows perfectly.",
+            "cloud_title": "Cloud Migration",
+            "cloud_desc": "Seamlessly move your infrastructure to the cloud with our expert migration strategies and minimal downtime.",
+            "security_title": "Cyber Security",
+            "security_desc": "Protect your valuable data with our state-of-the-art security audits, monitoring, and compliance services.",
+            "analytics_title": "Data Analytics",
+            "analytics_desc": "Turn your data into actionable insights with our advanced analytics and visualization tools.",
+            "mobile_title": "Mobile Solutions",
+            "mobile_desc": "Reach your customers on the go with responsive, high-performance mobile applications.",
+            "consulting_title": "IT Consulting",
+            "consulting_desc": "Strategic advice to help you align your technology with your business goals."
+        },
+        "process": {
+            "title": "Our Process",
+            "step1_title": "1. Discover",
+            "step1_desc": "We analyze your needs and goals.",
+            "step2_title": "2. Design",
+            "step2_desc": "We create the blueprint for success.",
+            "step3_title": "3. Deploy",
+            "step3_desc": "We launch and support your growth."
+        }
+    },
+    "pricing": {
+        "header": {
+            "title": "Simple Pricing",
+            "subtitle": "Choose the plan that fits your business size and needs."
+        },
+        "cards": {
+            "starter_title": "Starter",
+            "business_title": "Business",
+            "enterprise_title": "Enterprise",
+            "most_popular": "Most Popular",
+            "per_mo": "/mo",
+            "choose_starter": "Choose Starter",
+            "choose_business": "Choose Business",
+            "contact_sales": "Contact Sales"
+        },
+        "features": {
+            "users_5": "5 Users",
+            "users_20": "20 Users",
+            "users_unlimited": "Unlimited Users",
+            "storage_10gb": "10GB Storage",
+            "storage_100gb": "100GB Storage",
+            "storage_1tb": "1TB Storage",
+            "support_basic": "Basic Support",
+            "support_priority": "Priority Support",
+            "support_dedicated": "24/7 Dedicated Support",
+            "analytics_basic": "Basic Analytics",
+            "analytics_advanced": "Advanced Analytics",
+            "api_access": "API Access"
+        },
+        "comparison": {
+            "title": "Compare Features",
+            "col_feature": "Feature",
+            "feat_mobile": "Mobile App Access",
+            "feat_integrations": "Custom Integrations",
+            "feat_sla": "SLA Guarantee",
+            "feat_account_mgr": "Dedicated Account Manager"
+        }
+    },
+    "faq": {
+        "header": {
+            "title": "Frequently Asked Questions",
+            "subtitle": "Find answers to common questions about our platform."
+        },
+        "search_placeholder": "Search questions...",
+        "q1": "What is SaaSCo?",
+        "a1": "SaaSCo is a comprehensive platform designed to help businesses scale their digital operations through automated workflows, advanced analytics, and seamless cloud integration.",
+        "q2": "How much does it cost?",
+        "a2": "We offer flexible pricing starting at $29/month. You can view our full pricing details on the <a href='pricing.html'>Pricing page</a>.",
+        "q3": "Can I cancel anytime?",
+        "a3": "Yes, absolutely. There are no long-term contracts for our monthly plans. You can cancel your subscription at any time from your dashboard.",
+        "q4": "Do you offer technical support?",
+        "a4": "Yes, all plans include access to our support team. Business and Enterprise plans receive priority 24/7 support.",
+        "q5": "Is my data secure?",
+        "a5": "Security is our top priority. We use bank-grade encryption and comply with all major data protection regulations (GDPR, CCPA)."
+    },
+    "contact": {
+        "header": {
+            "title": "Get in Touch",
+            "subtitle": "We'd love to hear from you. Send us a message and we'll respond as soon as possible."
+        },
+        "info": {
+            "title": "Contact Information",
+            "address_label": "Address",
+            "email_label": "Email",
+            "phone_label": "Phone",
+            "address_val": "123 Innovation Drive, Tech City, TC 90210"
+        },
+        "form": {
+            "name_label": "Name",
+            "name_placeholder": "John Doe",
+            "email_label": "Email",
+            "email_placeholder": "john@example.com",
+            "subject_label": "Subject",
+            "subject_placeholder": "How can we help?",
+            "message_label": "Message",
+            "message_placeholder": "Your message...",
+            "success_message": "Message Sent! (Demo)"
+        }
+    },
+    "privacy": {
+        "header": {
+            "title": "Privacy Policy",
+            "subtitle": "Last Updated: October 2023"
+        },
+        "intro_title": "1. Introduction",
+        "intro_text": "Welcome to SaaSCo. We respect your privacy and are committed to protecting your personal data. This privacy policy will inform you as to how we look after your personal data when you visit our website.",
+        "collect_title": "2. Information We Collect",
+        "collect_text": "We may collect, use, store and transfer different kinds of personal data about you which we have grouped together follows:",
+        "collect_li1": "<strong>Identity Data:</strong> includes first name, last name, username or similar identifier.",
+        "collect_li2": "<strong>Contact Data:</strong> includes billing address, delivery address, email address and telephone numbers.",
+        "collect_li3": "<strong>Technical Data:</strong> includes internet protocol (IP) address, your login data, browser type and version.",
+        "use_title": "3. How We Use Your Data",
+        "use_text": "We will only use your personal data when the law allows us to. Most commonly, we will use your personal data in the following circumstances:",
+        "use_li1": "Where we need to perform the contract we are about to enter into or have entered into with you.",
+        "use_li2": "Where it is necessary for our legitimate interests (or those of a third party) and your interests and fundamental rights do not override those interests.",
+        "security_title": "4. Data Security",
+        "security_text": "We have put in place appropriate security measures to prevent your personal data from being accidentally lost, used or accessed in an unauthorized way, altered or disclosed.",
+        "contact_title": "5. Contact Us",
+        "contact_text": "If you have any questions about this privacy policy or our privacy practices, please contact us at: <a href='mailto:privacy@saasco.com'>privacy@saasco.com</a>."
+    }
+}
